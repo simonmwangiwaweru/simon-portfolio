@@ -82,7 +82,7 @@ export const projects: Project[] = [
       ],
     },
     images: [],
-    featured: true,
+    featured: false,
   },
   {
     slug: "this-is-margs",
@@ -109,6 +109,26 @@ export const projects: Project[] = [
     },
     images: [],
     featured: false,
+  },
+  {
+    slug: "bave-studio",
+    title: "Bave Studio",
+    tagline:
+      "A CMS-driven website for a Kenyan photography, videography, and live-streaming studio.",
+    role: "Freelance full-stack developer",
+    stack: ["Next.js", "TypeScript", "Sanity CMS", "Tailwind CSS", "Vercel"],
+    problem:
+      "A photography and videography studio needed a site that could show off three distinct services — photography, videography, and live streaming — and be kept up to date with new galleries and testimonials without ever calling a developer.",
+    built:
+      "A Next.js site backed by a Sanity CMS content model (galleries, testimonials, and a dedicated live-streaming case-study type) so the client can publish new work, reorder featured shoots, and manage their own bio and contact details entirely through a Sanity Studio login. Built with a cinematic hero, parallax and dark gallery layouts suited to photo/video work, a dark mode toggle, WhatsApp contact integration, and LocalBusiness structured data for local SEO. Delivered with a plain-English content guide so the client can run the site independently.",
+    outcome:
+      "A live client site where content ownership is fully handed off — the client publishes and reorders their own galleries and testimonials with no code involved — backed by a real content-management documentation handover, not just a working demo.",
+    links: {
+      live: "https://bave-studio-live.vercel.app",
+      github: "https://github.com/simonmwangiwaweru/bave-studio-website",
+    },
+    images: [],
+    featured: true,
   },
   {
     slug: "water-tracker",
