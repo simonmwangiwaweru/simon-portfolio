@@ -1,0 +1,24 @@
+export const meta = {
+  title: "What USSD Taught Me About Who Gets Left Out",
+  date: "2026-08-11",
+  summary:
+    "Building Kazi Mtaani meant designing for a phone that isn't a smartphone — and that constraint changed how I think about who software is actually for.",
+};
+
+I started Kazi Mtaani as a final-year project at JKUAT. On paper it's a job marketplace. In practice, it's an argument I wanted to make in code: that "everyone has a smartphone now" is a claim that only holds if you don't look too closely at who "everyone" excludes.
+
+Fundis. Cleaners. Casual laborers. The people doing the actual physical work that keeps a city running often don't have a smartphone, or don't have data on the days it matters most. Every job platform I looked at assumed otherwise. Build a nice React app, ship it, done — and quietly write off the exact people who need work the most.
+
+So the real design question wasn't "how do I build a marketplace." It was "how do I build one that works on a KES 2,000 phone with no internet." That's what sent me into USSD.
+
+USSD is not a forgiving medium. No screens, no images, no undo button — just short menus of text, a few kilobytes at a time, over a protocol built in the '90s for checking airtime balance. Every job listing, every application, every confirmation had to be redesigned as a tree of numbered choices a worker could navigate blind, on any handset, for the cost of a text message. Wiring that up through Africa's Talking, and getting it to talk to the same backend as the web app clients used, was the hardest integration problem I'd solved up to that point — not because any single piece was exotic, but because the constraint was unforgiving in a way "just add a fallback" software rarely is.
+
+Then there was trust. A cleaner who shows up and does the job has no leverage if the client just doesn't pay. A client who pays upfront has no guarantee the work gets done. Neither side should have to take that risk on faith — so payment sits in M-Pesa escrow, held until the client confirms the job is complete. Nobody had to trust a stranger. The system did.
+
+## The lesson underneath the code
+
+None of this is dramatic. Nobody's going to put "USSD state machine" on a highlight reel. But building it taught me something I keep coming back to: the interesting engineering problem is usually hiding behind the person the default solution left out. Smartphone-first isn't wrong, exactly — it's just incomplete. There's a whole class of real users on the other side of that assumption, and building for them isn't charity work, it's just harder, more honest engineering.
+
+I came into software from graphic design, making posters with no budget and no shortcuts. Kazi Mtaani is the same instinct pointed at a bigger problem: work with the real constraint in front of you instead of the convenient one. A USSD menu that a fundi in Kariobangi can actually use, on the phone he actually owns, mattered more to me than a slicker app that only worked for people who already had options.
+
+That's still the question I ask on every project since: who does the easy version of this leave out, and what would it take to not leave them out?

@@ -6,6 +6,7 @@ export type PostMeta = {
 
 const postLoaders = {
   "hello-world": () => import("@/content/posts/hello-world.mdx"),
+  "kazi-mtaani-ussd": () => import("@/content/posts/kazi-mtaani-ussd.mdx"),
 } as const;
 
 export type PostSlug = keyof typeof postLoaders;
