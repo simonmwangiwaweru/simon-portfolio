@@ -144,7 +144,7 @@ export const projects: Project[] = [
     outcome:
       "A purpose-built tool solving a real operational problem for a real business, with deliberate trade-offs (no login, local-first writes, offline queueing) made for the actual constraints of the use case rather than by default.",
     links: {
-      live: "https://water-tracker-theta-ten.vercel.app",
+      live: "https://water-tracker-am66.vercel.app",
       github: "https://github.com/simonmwangiwaweru/water-tracker",
     },
     images: [],
