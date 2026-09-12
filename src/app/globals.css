@@ -1,13 +1,13 @@
 @import "tailwindcss";
 
 :root {
-  --paper: #fafaf7;
-  --ink: #0a0a0a;
-  --accent: #ff5c39;
-  --accent-ink: #fff5f2;
-  --muted: #6b6862;
-  --border: #e6e2d9;
-  --card: #ffffff;
+  --paper: #eae3de;
+  --ink: #175a67;
+  --accent: #2a707c;
+  --accent-ink: #eae3de;
+  --muted: #4f7880;
+  --border: rgba(23, 90, 103, 0.28);
+  --card: rgba(255, 255, 255, 0.34);
 }
 
 @theme inline {
@@ -25,11 +25,12 @@
 body {
   background: var(--paper);
   color: var(--ink);
+  font-family: var(--font-body), "Helvetica Neue", Arial, sans-serif;
 }
 
 ::selection {
-  background: var(--accent);
-  color: var(--accent-ink);
+  background: var(--ink);
+  color: var(--paper);
 }
 
 :focus-visible {

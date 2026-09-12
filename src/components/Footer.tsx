@@ -3,53 +3,9 @@ import { site } from "@/lib/site";
 import GithubIcon from "@/components/icons/GithubIcon";
 import LinkedinIcon from "@/components/icons/LinkedinIcon";
 
+const video = "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260901_122529_931c22c8-8d2d-47c0-ad51-b97f56a91e42.mp4";
+const poster = "https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/4f690bd1-881a-4192-82f2-d714d34c8fb9.png";
+
 export default function Footer() {
-  return (
-    <footer className="border-t border-border">
-      <div className="mx-auto flex max-w-6xl flex-col gap-6 px-6 py-10 sm:flex-row sm:items-center sm:justify-between">
-        <div>
-          <p className="font-display text-base font-bold">{site.name}</p>
-          <p className="text-sm text-muted">{site.location}</p>
-        </div>
-
-        <ul className="flex items-center gap-5">
-          <li>
-            <a
-              href={`mailto:${site.email}`}
-              aria-label="Email Simon"
-              className="text-ink/70 transition-colors hover:text-accent"
-            >
-              <Mail size={20} />
-            </a>
-          </li>
-          <li>
-            <a
-              href={site.github}
-              target="_blank"
-              rel="noreferrer noopener"
-              aria-label="Simon's GitHub profile"
-              className="text-ink/70 transition-colors hover:text-accent"
-            >
-              <GithubIcon size={20} />
-            </a>
-          </li>
-          <li>
-            <a
-              href={site.linkedin}
-              target="_blank"
-              rel="noreferrer noopener"
-              aria-label="Simon's LinkedIn profile"
-              className="text-ink/70 transition-colors hover:text-accent"
-            >
-              <LinkedinIcon size={20} />
-            </a>
-          </li>
-        </ul>
-
-        <p className="text-sm text-muted">
-          &copy; {new Date().getFullYear()} {site.name}
-        </p>
-      </div>
-    </footer>
-  );
+  return <footer className="relative isolate overflow-hidden bg-paper text-ink"><div className="absolute inset-0 -z-10 hidden lg:block" aria-hidden="true"><video autoPlay muted loop playsInline preload="auto" poster={poster} className="h-full w-full object-cover object-center"><source src={video} type="video/mp4" /></video></div><div className="mx-auto max-w-7xl px-6 py-16 lg:min-h-[42rem] lg:py-20"><div className="flex h-full flex-col justify-between gap-20"><div className="max-w-xl"><p className="font-display text-5xl font-medium leading-none sm:text-6xl">{site.name}</p><p className="mt-7 text-sm text-ink/80">{site.location}</p><a href={`mailto:${site.email}`} className="mt-9 inline-flex items-center gap-3 border border-ink bg-paper/50 px-5 py-3 text-xs font-semibold uppercase tracking-[.12em] transition-colors hover:bg-ink hover:text-paper"><Mail size={16} />{site.email}</a></div><div className="flex flex-col justify-between gap-8 border-t border-ink/35 pt-6 sm:flex-row sm:items-end"><ul className="flex items-center gap-5"><li><a href={site.github} target="_blank" rel="noreferrer noopener" aria-label="Simon's GitHub profile" className="transition-opacity hover:opacity-60"><GithubIcon size={22} /></a></li><li><a href={site.linkedin} target="_blank" rel="noreferrer noopener" aria-label="Simon's LinkedIn profile" className="transition-opacity hover:opacity-60"><LinkedinIcon size={22} /></a></li></ul><p className="text-xs text-ink/70">&copy; {new Date().getFullYear()} {site.name}</p></div></div></div><div className="lg:hidden" aria-hidden="true"><video autoPlay muted loop playsInline preload="auto" poster={poster} className="block h-auto w-full"><source src={video} type="video/mp4" /></video></div></footer>;
 }

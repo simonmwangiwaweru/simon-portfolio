@@ -7,40 +7,5 @@ import { site } from "@/lib/site";
 import Reveal from "@/components/Reveal";
 
 export default function Hero() {
-  return (
-    <section className="mx-auto flex max-w-6xl flex-col gap-8 px-6 pb-20 pt-16 sm:pb-28 sm:pt-24">
-      <Reveal className="flex flex-col gap-8">
-        <p className="font-display text-sm font-semibold uppercase tracking-[0.2em] text-accent">
-          Full-stack developer &amp; designer · {site.location}
-        </p>
-
-        <h1 className="max-w-4xl font-display text-5xl font-bold leading-[1.05] tracking-tight sm:text-6xl md:text-7xl">
-          {site.name}
-        </h1>
-
-        <p className="max-w-2xl text-lg text-ink/80 sm:text-xl">
-          {site.pitch}
-        </p>
-
-        <div className="flex flex-wrap items-center gap-4 pt-2">
-          <Link
-            href="/#projects"
-            className="inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 text-sm font-semibold text-paper transition-colors hover:bg-accent"
-          >
-            View Projects
-            <ArrowRight size={16} />
-          </Link>
-          <motion.a
-            href={site.cvPath}
-            download
-            whileTap={{ scale: 0.96 }}
-            className="inline-flex items-center gap-2 rounded-full border border-ink px-6 py-3 text-sm font-semibold text-ink transition-colors hover:border-accent hover:text-accent"
-          >
-            Download CV
-            <Download size={16} />
-          </motion.a>
-        </div>
-      </Reveal>
-    </section>
-  );
+  return <section className="relative overflow-hidden border-b border-border"><div className="mx-auto flex min-h-[calc(100svh-77px)] max-w-7xl flex-col justify-center px-6 py-20 sm:py-28"><Reveal className="max-w-5xl"><p className="text-xs font-semibold uppercase tracking-[.2em] text-accent">Full-stack developer &amp; designer Â· {site.location}</p><h1 className="mt-5 max-w-4xl font-display text-6xl font-medium leading-[.9] tracking-tight sm:text-7xl md:text-8xl">{site.name}</h1><p className="mt-8 max-w-2xl text-base leading-8 text-ink/80 sm:text-lg">{site.pitch}</p><div className="flex flex-wrap items-center gap-4 pt-9"><Link href="/#projects" className="inline-flex items-center gap-2 bg-ink px-6 py-3.5 text-xs font-semibold uppercase tracking-[.12em] text-paper transition-colors hover:bg-[#0f454f]">View Projects <ArrowRight size={16} /></Link><motion.a href={site.cvPath} download whileTap={{ scale: 0.96 }} className="inline-flex items-center gap-2 border border-ink px-6 py-3.5 text-xs font-semibold uppercase tracking-[.12em] text-ink transition-colors hover:border-accent hover:text-accent">Download CV <Download size={16} /></motion.a></div></Reveal></div></section>;
 }
