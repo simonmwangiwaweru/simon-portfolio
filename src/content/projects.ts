@@ -254,6 +254,7 @@ export const projects: Project[] = [
     outcome:
       "A single end-to-end delivery spanning three surfaces — API, web, and mobile — completed to a professional handover standard, not just a working demo.",
     links: {
+      live: "https://simple-survey-web-one.vercel.app",
       repos: [
         {
           label: "API",
@@ -332,7 +333,6 @@ export const projects: Project[] = [
     outcome:
       "A purpose-built tool solving a real operational problem for a real business, with deliberate trade-offs (no login, local-first writes, offline queueing) made for the actual constraints of the use case rather than by default.",
     links: {
-      live: "https://water-tracker-am66.vercel.app",
       github: "https://github.com/simonmwangiwaweru/water-tracker",
     },
     images: [],
