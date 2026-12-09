@@ -18,6 +18,194 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "marketlens",
+    title: "MarketLens",
+    tagline:
+      "A source-verified AI export-market intelligence system for small businesses and agricultural exporters.",
+    role: "Full-stack & AI engineer (personal project)",
+    stack: [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Three.js",
+      "Node.js",
+      "Express",
+      "Gemini API (Search Grounding)",
+      "Zod",
+      "jsPDF",
+    ],
+    problem:
+      "Small businesses and agricultural exporters researching international buyers often get unverified AI summaries or generic filler — making it risky to act on demand, competitor, or customs claims.",
+    built:
+      "An end-to-end multi-agent research pipeline featuring corridor eligibility screening, 4-pillar research planning (demand, competitors, import requirements, buyer segments), parallel Gemini Search-grounded agents with live public-source fallback, SSRF-hardened server-side source verification that audits quotes and figures against fetched web pages, real-time SSE streaming, an interactive 3D Three.js globe UI, and strictly cited PDF brief exports.",
+    outcome:
+      "A citation-backed export research tool verified against a 10-corridor evaluation harness that separates confirmed evidence from explicit knowledge gaps instead of hallucinating.",
+    links: {
+      github: "https://github.com/simonmwangiwaweru/marketlens",
+    },
+    images: [],
+    featured: true,
+  },
+  {
+    slug: "kfs-inventory-scan",
+    title: "KFS Inventory Scan",
+    tagline:
+      "Field inventory digitization and handwriting-verification system for Kenya Forestry Research Institute (KEFRI).",
+    role: "Full-stack & mobile developer",
+    stack: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Dexie.js (IndexedDB)",
+      "PDF.js",
+      "Gemini Vision API",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "AWS Textract",
+      "Kotlin (Android)",
+    ],
+    problem:
+      "KEFRI field teams record stumpage appraisal data (AGW-85-01 forms) on paper sheets in remote forest stations — manual transcription into spreadsheets is slow and prone to errors on messy handwriting.",
+    built:
+      "An offline-first web and Android scanning system that lets field officers photograph paper forms or load PDFs, extracts structured tree, species, DBH, and height rows server-side via Gemini Multimodal Vision (and an Express/AWS Textract API companion), flags low-confidence handwritten cells with ranked candidate predictions for side-by-side human review, stores records locally in IndexedDB, and exports clean Excel (.xlsx) sheets.",
+    outcome:
+      "Turns multi-page handwritten forestry appraisal sheets into auditable, Excel-ready datasets with human-in-the-loop verification built around real field connectivity constraints.",
+    links: {
+      live: "https://kfs-ocr.vercel.app",
+      repos: [
+        {
+          label: "Web & Android (Gemini Vision)",
+          url: "https://github.com/simonmwangiwaweru/kfs-ocr",
+        },
+        {
+          label: "Server API (Textract)",
+          url: "https://github.com/simonmwangiwaweru/kfs-inventory-scan",
+        },
+      ],
+    },
+    images: [],
+    featured: true,
+  },
+  {
+    slug: "calm-online",
+    title: "Calm Online (KaziFinance)",
+    tagline:
+      "An offline-first business and personal financial operating system with Firebase sync and Android APK support.",
+    role: "Full-stack & mobile developer",
+    stack: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Firebase Firestore",
+      "Gemini API",
+      "PWA",
+      "Capacitor (Android)",
+    ],
+    problem:
+      "Freelancers and small operators with irregular cash flow often mix client job expenses, worker advances, and personal spending together — losing sight of true job profitability and weekly obligations.",
+    built:
+      "A dual-ledger financial OS separating personal and business accounts, complete with job costing, product sales, worker and contractor settlement tracking, a structured multi-step weekly closing ritual for reconciliation and profit distribution, real-time Firebase Firestore sync with offline-first PWA caching, and a pre-configured Capacitor Android build.",
+    outcome:
+      "Brings disciplined accounting workflows, offline reliability, and native Android packaging into one cohesive operational tool for solo operators and small teams.",
+    links: {
+      github: "https://github.com/simonmwangiwaweru/KEV-CALMONLINE",
+    },
+    images: [],
+    featured: false,
+  },
+  {
+    slug: "lantern-serviced-apartments",
+    title: "Lantern Serviced Apartments",
+    tagline:
+      "A hospitality and executive boardroom showcase for serviced living on Chemilil Road, Parklands, Nairobi.",
+    role: "Freelance full-stack developer",
+    stack: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Motion",
+      "Express",
+      "Gemini API",
+      "Vercel",
+    ],
+    problem:
+      "Lantern Serviced Apartments needed a refined digital presence capable of presenting furnished suites, an on-site dining atrium, and executive boardroom facilities with transparent rate comparisons.",
+    built:
+      "An editorial hospitality showcase featuring a global Room Only vs. Bed & Breakfast board-type toggle across suites, interactive suite and boardroom detail modals, a stay and booking estimator, a lightbox gallery, location mapping, and QR code sharing.",
+    outcome:
+      "A deployed hospitality site tailored to corporate and extended-stay guests in Nairobi, pairing editorial typography with practical booking estimation tools.",
+    links: {
+      live: "https://khadija-kuria.vercel.app",
+      github: "https://github.com/simonmwangiwaweru/KHADIJA-KURIA",
+    },
+    images: [],
+    featured: false,
+  },
+  {
+    slug: "undignified-merch",
+    title: "Undignified Merch",
+    tagline:
+      "An event fundraising storefront and sponsorship portal with WhatsApp checkout and Paybill giving.",
+    role: "Freelance full-stack developer",
+    stack: ["React", "TypeScript", "Vite", "CSS", "Vercel"],
+    problem:
+      "Redeemed Gospel Church Ruiru needed a fast merch storefront and sponsor portal to fundraise for Undignified Worship Night 2026 without payment gateway fees or complex account friction.",
+    built:
+      "An accessible black-and-gold storefront featuring an event hero with reduced-motion fallback, category filtering and search across hoodies, polos, tees, caps, and jute bags in KES, a bag drawer that sends pre-formatted orders straight to WhatsApp, one-tap Family Bank Paybill copy flows, and sponsor/vendor stall application forms.",
+    outcome:
+      "A zero-gateway ecommerce and fundraising experience built specifically around how local Kenyan buyers confirm orders via WhatsApp and pay via M-Pesa Paybill.",
+    links: {
+      live: "https://clothes-five-woad.vercel.app",
+      github: "https://github.com/simonmwangiwaweru/UNDIGNIFIED-MERCH",
+    },
+    images: [],
+    featured: false,
+  },
+  {
+    slug: "the-emporium",
+    title: "The Emporium",
+    tagline:
+      "A lightweight ecommerce storefront for specialty teas, spices, and pantry goods across Kenya.",
+    role: "Freelance full-stack developer",
+    stack: ["HTML", "CSS", "JavaScript", "Node.js", "Express", "Vercel"],
+    problem:
+      "A Kenyan pantry and specialty goods brand needed a crisp, fast-loading storefront with countrywide delivery info, shopping cart flows, and simple catalog management.",
+    built:
+      "A multi-page storefront (shop catalog, cart, and inventory admin pages) served through a Node.js and Express app, showcasing curated teas, spices, and pantry products with interactive cart state and straightforward catalog management.",
+    outcome:
+      "A clean, fast-loading retail site built with minimal runtime overhead and practical product administration.",
+    links: {
+      live: "https://the-emporium-storefront.vercel.app",
+      github: "https://github.com/simonmwangiwaweru/the-emporium-storefront",
+    },
+    images: [],
+    featured: false,
+  },
+  {
+    slug: "ruiru-vampire",
+    title: "The Ruiru Vampire — Field Guide",
+    tagline:
+      "An interactive satirical fan-lore field guide to the Kenyan 'Ruiru Vampire' internet legend.",
+    role: "Frontend developer & designer (creative side project)",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Three.js", "Vercel"],
+    problem:
+      "Wanted to turn a viral local Kenyan internet meme into a polished, atmospheric interactive microsite rather than a disposable social thread.",
+    built:
+      "A dark-mode Next.js App Router experience featuring a custom scroll-linked pipe indicator, sightings log, meme carousel, survival guide, FAQ, and interactive 3D WebGL visual effects.",
+    outcome:
+      "A playful, fast-shipping editorial microsite demonstrating motion craft, dark-mode typography, and creative frontend storytelling.",
+    links: {
+      live: "https://ruiru-vampire.vercel.app",
+      github: "https://github.com/simonmwangiwaweru/ruiru-vampire",
+    },
+    images: [],
+    featured: false,
+  },
+  {
     slug: "kazi-mtaani",
     title: "Kazi Mtaani",
     tagline:
