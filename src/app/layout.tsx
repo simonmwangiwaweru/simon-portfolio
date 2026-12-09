@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Cormorant_Garamond, Poppins } from "next/font/google";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
-import AmbientCranes from "@/components/AmbientCranes";
 import { site } from "@/lib/site";
 import "./globals.css";
 
@@ -18,5 +17,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en" className={`${cormorantGaramond.variable} ${poppins.variable} h-full antialiased`}><body className="flex min-h-full flex-col bg-paper font-body text-ink"><AmbientCranes /><Nav /><main className="flex-1">{children}</main><Footer /></body></html>;
+  return <html lang="en" className={`${cormorantGaramond.variable} ${poppins.variable} h-full antialiased`}><body className="flex min-h-full flex-col bg-paper font-body text-ink"><Nav /><main className="flex-1">{children}</main><Footer /></body></html>;
 }
