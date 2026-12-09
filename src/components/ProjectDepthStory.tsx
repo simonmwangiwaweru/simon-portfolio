@@ -50,6 +50,41 @@ function DepthSection({
   );
 }
 
+function DepthScreenshot({ src, alt }: { src: string; alt: string }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const { scrollYProgress } = useScroll({
+    target: ref,
+    offset: ["start end", "center center"],
+  });
+
+  const smooth = useSpring(scrollYProgress, {
+    stiffness: 110,
+    damping: 24,
+    mass: 0.4,
+  });
+
+  const y = useTransform(smooth, [0, 1], [40, 0]);
+  const scale = useTransform(smooth, [0, 1], [0.95, 1]);
+  const opacity = useTransform(smooth, [0, 0.65, 1], [0.35, 0.9, 1]);
+
+  return (
+    <motion.div
+      ref={ref}
+      style={{ y, scale, opacity }}
+      className="overflow-hidden border border-border bg-white will-change-transform"
+    >
+      <Image
+        src={src}
+        alt={alt}
+        width={1920}
+        height={900}
+        sizes="(max-width: 896px) 100vw, 896px"
+        className="block h-auto w-full"
+      />
+    </motion.div>
+  );
+}
+
 export default function ProjectDepthStory({
   project,
   projectIndex,
@@ -174,17 +209,11 @@ export default function ProjectDepthStory({
         {project.images.length > 0 && (
           <div className="mt-12 flex flex-col gap-6">
             {project.images.map((image) => (
-              <div
+              <DepthScreenshot
                 key={image}
-                className="relative aspect-video w-full overflow-hidden border border-border"
-              >
-                <Image
-                  src={image}
-                  alt={`${project.title} screenshot`}
-                  fill
-                  className="object-cover"
-                />
-              </div>
+                src={image}
+                alt={`${project.title} screenshot`}
+              />
             ))}
           </div>
         )}

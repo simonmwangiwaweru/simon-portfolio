@@ -44,7 +44,7 @@ export const projects: Project[] = [
     links: {
       github: "https://github.com/simonmwangiwaweru/marketlens",
     },
-    images: [],
+    images: ["/assets/aistudio/Screenshot_2026-12-09_131643_bcecea72.png"],
     featured: true,
   },
   {
@@ -85,7 +85,7 @@ export const projects: Project[] = [
         },
       ],
     },
-    images: [],
+    images: ["/assets/aistudio/Screenshot_2026-12-09_131722_f9e4b4c2.png"],
     featured: true,
   },
   {
@@ -142,7 +142,7 @@ export const projects: Project[] = [
       live: "https://khadija-kuria.vercel.app",
       github: "https://github.com/simonmwangiwaweru/KHADIJA-KURIA",
     },
-    images: [],
+    images: ["/assets/aistudio/Screenshot_2026-12-09_132436_d5de7bf2.png"],
     featured: false,
   },
   {
@@ -162,7 +162,7 @@ export const projects: Project[] = [
       live: "https://clothes-five-woad.vercel.app",
       github: "https://github.com/simonmwangiwaweru/UNDIGNIFIED-MERCH",
     },
-    images: [],
+    images: ["/assets/aistudio/Screenshot_2026-12-09_132516_799880fb.png"],
     featured: false,
   },
   {
@@ -182,7 +182,7 @@ export const projects: Project[] = [
       live: "https://the-emporium-storefront.vercel.app",
       github: "https://github.com/simonmwangiwaweru/the-emporium-storefront",
     },
-    images: [],
+    images: ["/assets/aistudio/Screenshot_2026-12-09_132603_cc2bcc1a.png"],
     featured: false,
   },
   {
@@ -202,7 +202,7 @@ export const projects: Project[] = [
       live: "https://ruiru-vampire.vercel.app",
       github: "https://github.com/simonmwangiwaweru/ruiru-vampire",
     },
-    images: [],
+    images: ["/assets/aistudio/Screenshot_2026-12-09_132644_4559f7bb.png"],
     featured: false,
   },
   {
@@ -229,7 +229,7 @@ export const projects: Project[] = [
       live: "https://kazi-mtaani.onrender.com",
       github: "https://github.com/simonmwangiwaweru/kazi-mtaani",
     },
-    images: [],
+    images: ["/assets/aistudio/Screenshot_2026-12-09_132725_767d7ccd.png"],
     featured: true,
   },
   {
@@ -270,7 +270,7 @@ export const projects: Project[] = [
         },
       ],
     },
-    images: [],
+    images: ["/assets/aistudio/Screenshot_2026-12-09_132757_908f93e8.png"],
     featured: false,
   },
   {
@@ -296,7 +296,7 @@ export const projects: Project[] = [
       live: "https://this-is-margs.vercel.app",
       github: "https://github.com/simonmwangiwaweru/this-is-margs",
     },
-    images: [],
+    images: ["/assets/aistudio/Screenshot_2026-12-09_132848_14c0a414.png"],
     featured: false,
   },
   {
@@ -316,7 +316,7 @@ export const projects: Project[] = [
       live: "https://bave-studio-live.vercel.app",
       github: "https://github.com/simonmwangiwaweru/bave-studio-website",
     },
-    images: [],
+    images: ["/assets/aistudio/Screenshot_2026-12-09_132918_c2dcfeb8.png"],
     featured: true,
   },
   {
@@ -378,7 +378,7 @@ export const projects: Project[] = [
       live: "https://the-snicker-lab.vercel.app",
       github: "https://github.com/simonmwangiwaweru/the-snicker-lab",
     },
-    images: [],
+    images: ["/assets/aistudio/Screenshot_2026-12-09_133013_4a96f334.png"],
     featured: false,
   },
 ];

@@ -8,12 +8,13 @@ export default function ProjectCard({ project }: { project: Project }) {
   return (
     <article className="group relative flex min-h-[25rem] flex-col justify-between border border-border bg-card p-7 transition-colors hover:bg-ink hover:text-paper sm:p-9">
       {cover && (
-        <div className="relative -mx-7 -mt-7 mb-8 aspect-[16/10] overflow-hidden border-b border-border sm:-mx-9 sm:-mt-9">
+        <div className="relative -mx-7 -mt-7 mb-8 aspect-[21/10] overflow-hidden border-b border-border bg-white sm:-mx-9 sm:-mt-9">
           <Image
             src={cover}
             alt={`${project.title} screenshot`}
             fill
-            className="object-cover transition-transform duration-500 group-hover:scale-105"
+            sizes="(max-width: 640px) 100vw, 50vw"
+            className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
           />
         </div>
       )}

@@ -12,7 +12,7 @@ import { useRouter } from "next/navigation";
 import * as THREE from "three";
 import { ArrowUpRight, Grid2x2, Layers } from "lucide-react";
 import type { Project } from "@/content/projects";
-import { createProjectTexture } from "@/lib/projectTexture";
+import { createProjectTexture, renderProjectPlate } from "@/lib/projectTexture";
 import ProjectCard from "@/components/ProjectCard";
 
 function subscribeMotion(callback: () => void) {
@@ -199,6 +199,9 @@ export default function ProjectsDepthGallery({
       hoverLift: number;
     };
 
+    let cancelled = false;
+    const loadedScreenshots = new Map<number, HTMLImageElement>();
+
     const frames: FrameEntry[] = projects.map((project, i) => {
       const side = i % 2 === 0 ? -1 : 1;
       const z = -i * zSpacing;
@@ -223,6 +226,20 @@ export default function ProjectsDepthGallery({
 
       scene.add(group);
 
+      const screenshotSrc = project.images[0];
+      if (screenshotSrc) {
+        const img = new window.Image();
+        img.decoding = "async";
+        img.onload = () => {
+          if (cancelled) return;
+          loadedScreenshots.set(i, img);
+          const canvas = texture.image as HTMLCanvasElement;
+          renderProjectPlate(canvas, project, i, img);
+          texture.needsUpdate = true;
+        };
+        img.src = screenshotSrc;
+      }
+
       return {
         group,
         hitMesh,
@@ -238,17 +255,19 @@ export default function ProjectsDepthGallery({
       };
     });
 
-    // Refresh textures once display & body Google Fonts are ready
-    let cancelled = false;
+    // Refresh textures once display & body Google Fonts are ready while preserving loaded screenshots
     if (document.fonts && document.fonts.ready) {
       document.fonts.ready.then(() => {
         if (cancelled) return;
         for (const f of frames) {
-          const fresh = createProjectTexture(projects[f.index], f.index, maxAniso);
-          f.material.map = fresh;
-          f.material.needsUpdate = true;
-          f.texture.dispose();
-          f.texture = fresh;
+          const canvas = f.texture.image as HTMLCanvasElement;
+          renderProjectPlate(
+            canvas,
+            projects[f.index],
+            f.index,
+            loadedScreenshots.get(f.index) ?? null,
+          );
+          f.texture.needsUpdate = true;
         }
       });
     }
