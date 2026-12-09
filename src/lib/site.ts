@@ -8,7 +8,7 @@ export const site = {
   email: "simonmwangi51302@gmail.com",
   github: "https://github.com/simonmwangiwaweru",
   linkedin: "https://www.linkedin.com/in/simon-mwangidev",
-  cvPath: "/simon-mwangi-cv.pdf",
+  cvPath: "/assets/aistudio/simon-mwangi-cv__2__97350c00.pdf",
 } as const;
 
 export const navLinks = [

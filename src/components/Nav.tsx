@@ -36,7 +36,7 @@ export default function Nav() {
 
         <a
           href={site.cvPath}
-          download
+          download="simon-mwangi-cv.pdf"
           className="hidden rounded-full bg-ink px-5 py-2 text-sm font-semibold text-paper transition-colors hover:bg-accent md:inline-block"
         >
           Download CV
@@ -74,7 +74,7 @@ export default function Nav() {
             <li>
               <a
                 href={site.cvPath}
-                download
+                download="simon-mwangi-cv.pdf"
                 className="mt-2 inline-block rounded-full bg-ink px-5 py-2 text-sm font-semibold text-paper"
               >
                 Download CV
